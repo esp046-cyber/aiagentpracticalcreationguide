@@ -1,4 +1,4 @@
-const V="v1",A=["./","./index.html","./offline.html","./css/styles.css","./js/app.js","./js/guides-data.js","./manifest.webmanifest","./favicon.svg","./icons/icon-192.png","./icons/icon-512.png"];
+const V="v3",A=["./","./index.html","./offline.html","./css/styles.css","./js/app.js","./js/guides-data.js","./manifest.webmanifest","./favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-192.png","./icons/favicon-32x32.png","./apple-touch-icon.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>c.addAll(A))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener("message",e=>{if(e.data==="SKIP_WAITING")self.skipWaiting()});
