@@ -21,3 +21,9 @@ Live at: https://esp046-cyber.github.io/aiagentpracticalcreationguide/
 - `Ctrl/Cmd + K` opens the command palette: jump to any guide, filter by tool, switch themes.
 - View Transitions and spring motion are skipped automatically when `prefers-reduced-motion` is on.
 - Service worker cache is `v3`; bump `V` in `sw.js` whenever you change files.
+
+## v4 notes
+- Guides tab = compact progress bar + browsing; Tracks and Progress (stats, rings, backup) are their own tabs.
+- Dark mode uses low-chroma navy surfaces; High Contrast stays solid with no blur.
+- Guide drawer is a bottom sheet on phones (drag handle, swipe down to close, tick-off steps saved on-device).
+- Service worker cache is `v4`.
